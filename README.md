@@ -1,4 +1,4 @@
-# 徐原 (Flash)
+# Xu Yuan (Flash)
 
 Retired IBM project architect, scuba diving instructor, skier. Learning AI-assisted programming (Vibe Coding).
 
